@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arena_dust",
+    "displayName": "Dust",
+    "supportedKits": ["NODEBUFF", "NETHPOT", "AXE", "CRYSTAL", "SOUP", "BOXING", "BEDFIGHT"]
+  },
+  {
+    "id": "arena_winter",
+    "displayName": "Winter",
+    "supportedKits": ["NODEBUFF", "NETHPOT", "AXE", "CRYSTAL", "SOUP", "BOXING", "BEDFIGHT"]
+  },
+  {
+    "id": "arena_classic",
+    "displayName": "Classic",
+    "supportedKits": ["NODEBUFF", "NETHPOT", "AXE", "CRYSTAL", "SOUP", "BOXING", "BEDFIGHT"]
+  },
+  {
+    "id": "arena_highlands",
+    "displayName": "Highlands",
+    "supportedKits": ["NODEBUFF", "NETHPOT", "AXE", "CRYSTAL", "SOUP", "BOXING", "BEDFIGHT"]
+  },
+  {
+    "id": "arena_nether",
+    "displayName": "Nether",
+    "supportedKits": ["NODEBUFF", "NETHPOT", "AXE", "CRYSTAL", "SOUP", "BOXING", "BEDFIGHT"]
+  },
+  {
+    "id": "arena_cave",
+    "displayName": "Cave",
+    "supportedKits": ["NODEBUFF", "NETHPOT", "AXE", "CRYSTAL", "SOUP", "BOXING", "BEDFIGHT"]
+  },
+  {
+    "id": "arena_sumo_1",
+    "displayName": "Sumo Island",
+    "supportedKits": ["SUMO"]
+  },
+  {
+    "id": "arena_sumo_2",
+    "displayName": "Sumo Platform",
+    "supportedKits": ["SUMO"]
+  }
+]

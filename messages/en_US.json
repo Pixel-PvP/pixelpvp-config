@@ -1,0 +1,27 @@
+{
+  "queue.joined":              "<green>Joined <yellow>{kit} {mode}</yellow> queue.",
+  "queue.usage":               "<yellow>Usage: <white>/queue <kit> [ranked|unranked]",
+  "queue.unknown_kit":         "<red>Unknown kit: <white>{kit}<red>. Valid kits: NODEBUFF, NETHPOT, AXE, CRYSTAL, SOUP, BOXING, SUMO, BEDFIGHT",
+  "queue.unknown_mode":        "<red>Unknown mode. Use: <white>ranked<red> or <white>unranked",
+  "queue.player_only":         "<red>Only players can use this command.",
+  "queue.left":                "<yellow>You left the queue.",
+
+  "match.starting":            "<green>Match starting! Good luck!",
+  "match.new_round":           "<green>New round — fight!",
+  "match.round_result":        "<gray>Score \u2014 <yellow>{scores}",
+
+  "match.summary.header":      "<gray><strikethrough>                    </strikethrough>",
+  "match.summary.victory":     "<green><bold>Victory!",
+  "match.summary.defeat":      "<red><bold>Defeat",
+  "match.summary.details":     "<yellow>{kit} <gray>| <white>{duration}s",
+  "match.summary.elo":         "{delta} <gray>Elo",
+  "match.summary.footer":      "<gray><strikethrough>                    </strikethrough>",
+
+  "settings.gui.title":        "Player Settings",
+  "settings.gui.enabled":      "<green>Enabled",
+  "settings.gui.disabled":     "<red>Disabled",
+  "settings.gui.health_indicators": "Health Indicators",
+  "settings.gui.auto_requeue": "Auto Requeue",
+  "settings.gui.duel_requests":"Duel Requests",
+  "settings.gui.fall_damage":  "Fall Damage"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "NODEBUFF",
+    "displayName": "NoDeBuff",
+    "description": "Iron armor and sword with splash potions. No debuff potions allowed.",
+    "defaultBestOf": 3,
+    "allowedArenas": []
+  },
+  {
+    "id": "NETHPOT",
+    "displayName": "NetherPot",
+    "description": "Iron armor and sword with drinkable potions.",
+    "defaultBestOf": 3,
+    "allowedArenas": []
+  },
+  {
+    "id": "AXE",
+    "displayName": "Axe",
+    "description": "Netherite armor and axe with a shield.",
+    "defaultBestOf": 3,
+    "allowedArenas": []
+  },
+  {
+    "id": "CRYSTAL",
+    "displayName": "Crystal PvP",
+    "description": "Netherite armor and sword with end crystals and obsidian.",
+    "defaultBestOf": 3,
+    "allowedArenas": []
+  },
+  {
+    "id": "SOUP",
+    "displayName": "Soup",
+    "description": "Iron armor and sword with mushroom stew.",
+    "defaultBestOf": 3,
+    "allowedArenas": []
+  },
+  {
+    "id": "BOXING",
+    "displayName": "Boxing",
+    "description": "Golden armor with Strength I and Speed I. No weapons — use your fists.",
+    "defaultBestOf": 1,
+    "allowedArenas": []
+  },
+  {
+    "id": "SUMO",
+    "displayName": "Sumo",
+    "description": "No items. Knock your opponent off the platform into the void.",
+    "defaultBestOf": 3,
+    "allowedArenas": ["arena_sumo_1", "arena_sumo_2"]
+  },
+  {
+    "id": "BEDFIGHT",
+    "displayName": "BedFight",
+    "description": "Chainmail armor and iron sword with a bed and oak planks.",
+    "defaultBestOf": 1,
+    "allowedArenas": []
+  }
+]
